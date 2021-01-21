@@ -1,1 +1,3 @@
-Welcome to the car-iot-platform-from-kpu wiki!
+# 졸업작품 팀 레포지토리
+
+- 작업중입니다
